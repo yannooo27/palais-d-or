@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.merriweather{
+     font-family: "merriweather";
+}
+.redressed{
+     font-family: "redressed";
+}
+
+.navbar {
+    transition: all 0.3s;
+}
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.nav-link{
+    position: relative;
+    padding: 8px 16px;
+     transition: all 0.3s ease;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #f59e0b, #ef4444);
+    transition: width 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+    transform-origin: left;
+    
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    
+}
+
+.nav-link:hover {
+    transform: translateY(-13px);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    
+}
+/*section hero*/
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3)), url(images/sunset-pool.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+.gold-text {
+    color: #D4AF37;
+}
+.gold-bg {
+    color: #D4AF37;
+}
+
+.hero a{
+    color: #000000;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all .5s ease;
+    background-color: #ffffff4f;
+    padding: 15px;
+    border-radius: 15px;
+}
+.hero a:hover{
+     background-color: #D4AF37;
+     color: #000000;
+     border-radius: 15px;
+     padding: 15px;
+     transform: rotate(5deg);
+}
+
+/*section apropos de nous*/
+.about img{
+     width: 20rem;
+     height: 19rem;
+     border-radius: 5rem;
+}
+.about h2{
+     margin-top: -7rem;
+     margin-bottom: 5rem;
+}
+
+/*petite section hero*/
+.p-hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(images/umbrella-chair-around-swimming-pool.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+
+.footer-text a{
+     text-decoration: none;
+}

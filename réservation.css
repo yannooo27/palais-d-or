@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Redressed&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+.merriweather{
+     font-family: "merriweather";
+}
+.redressed{
+     font-family: "redressed";
+}
+
+.navbar {
+    transition: all 0.3s;
+}
+.navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.nav-link{
+    position: relative;
+    padding: 8px 16px;
+     transition: all 0.3s ease;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #f59e0b, #ef4444);
+    transition: width 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+    transform-origin: left;
+    
+}
+
+.nav-link:hover::after {
+    width: 100%;
+    
+}
+
+.nav-link:hover {
+    transform: translateY(-13px);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    
+}
+/*section hero*/
+.hero{
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3)), url(images/sunset-pool.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+.gold-text {
+    color: #D4AF37;
+}
+
+
+.glass-form {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 15rem;
+}
+.form-control {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 1px solid #ddd;
+    height: 50px;
+}
+.form-control:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.25);
+}
+.btn-gold {
+    background-color: #D4AF37;
+    color: white;
+    border: none;
+    transition: all 0.3s;
+}
+.btn-gold:hover {
+    background-color: #C9A227;
+    color: rgb(6, 6, 6);
+    transform: translateY(-10px);
+ }
+
+
+.contact{
+     margin-top: 10rem;
+}
+
+.contact-info {
+    transition: all 0.3s;
+}
+.contact-info:hover {
+    transform: translateY(-5px);
+}
+.contact-icon {
+    font-size: 2rem;
+    color: #D4AF37;
+    margin-bottom: 1rem;
+}
+
+.footer-text a{
+    text-decoration: none;
+}
